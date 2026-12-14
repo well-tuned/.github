@@ -3,24 +3,25 @@
   <h1>Well Tuned</h1>
   <p><strong>Precision in every detail • سيستم مبني ليك — يعني تحليل دقيق لشغلك</strong></p>
   <p>
-    <a href="https://well-tuned.net">🌐 well-tuned.net</a> •
-    <a href="mailto:contact@well-tuned.net">✉️ contact@well-tuned.net</a>
+    <a href="https://well-tuned.net">well-tuned.net</a> •
+    <a href="mailto:contact@well-tuned.net">contact@well-tuned.net</a>
   </p>
 </div>
 
 ---
 
-## Who We Are
+### Engineering Precision, Orchestrated.
 
-**Well Tuned** is an engineering-first technology startup building end-to-end digital and hardware systems for businesses across Egypt and the GCC:
+**Well Tuned** engineers bespoke, end-to-end digital and hardware ecosystems for enterprises and ambitious teams across Egypt and the GCC.
 
-1. **Custom ERP Systems** — Tailored business, inventory, manufacturing, and financial operations built around how real teams actually work (Cloudflare Workers + D1 + R2 + Native Android + iOS PWA + Tuned AI).
-2. **Software Applications & Websites** — High-craft web platforms, mobile apps, and bespoke Liquid Glass interfaces.
-3. **IoT Solutions (Hardware + Software)** — Connected devices, embedded firmware, and smart dashboards unified under one ecosystem.
-4. **Open Source Lab** — Selected tools, components, and utilities released for the developer community.
+- **Tuned AI** — Our proprietary, domain-tuned intelligence model engineered to reason over live operational, financial, and production telemetry with zero-noise executive precision.
+- **Custom ERP Architecture** — Purpose-built operational cores unifying manufacturing, inventory, finance, and real-time multi-device synchronization.
+- **Software & Platforms** — Ultra-responsive native and web experiences crafted with our signature **Liquid Glass** design language.
+- **Connected IoT Systems** — Custom hardware, embedded firmware, and telemetry command centers operating as one harmonized system.
+- **Open Source Lab** — Selected foundational tools and engineering artifacts shared with the developer community.
 
 ---
 
 <div align="center">
-  <sub>Built with precision by <strong>Well Tuned</strong> • Egypt</sub>
+  <sub>Engineered in Stealth & Precision • <strong>Well Tuned</strong></sub>
 </div>
